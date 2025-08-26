@@ -1,0 +1,183 @@
+---
+title: "Skills & Certifications"
+subtitle: "Technical, Administrative & Professional Competencies"
+---
+
+# Professional Skills & Certifications
+
+This comprehensive overview showcases my technical expertise, administrative capabilities, and professional competencies developed through education and hands-on experience.
+
+## Technical Skills
+
+### Software & Tools Proficiency
+
+::: {.panel-tabset}
+
+#### Microsoft Office Suite
+- **Excel**: Advanced functions, PivotTables, VBA macros, data analysis
+- **PowerPoint**: Professional presentations, data visualization, executive summaries
+- **Word**: Document creation, formatting, collaboration tools
+- **Outlook**: Email management, calendar coordination, task organization
+- **Access**: Database management, query creation, report generation
+
+#### Project Management Tools
+- **Asana**: Project planning, task assignment, progress tracking
+- **Trello**: Kanban boards, workflow management, team collaboration
+- **Microsoft Project**: Complex project scheduling, resource allocation
+- **Slack**: Team communication, file sharing, integration management
+
+#### Data Analysis & Visualization
+- **Power BI**: Business intelligence dashboards, data modeling
+- **Google Analytics**: Web analytics, performance tracking, reporting
+- **Excel Advanced Analytics**: Statistical analysis, forecasting models
+- **Tableau**: Data visualization, interactive dashboards *(Learning)*
+
+:::
+
+### Administrative Systems
+- **CRM Systems**: Salesforce, HubSpot, custom database management
+- **ERP Systems**: SAP, Oracle, QuickBooks integration
+- **Document Management**: SharePoint, Google Drive, Dropbox
+- **Communication Platforms**: Zoom, Microsoft Teams, WebEx
+
+## Administrative Skills
+
+### Executive Support
+- **Calendar Management**: Complex scheduling, travel coordination, meeting preparation
+- **Document Preparation**: Executive summaries, board presentations, policy documents
+- **Stakeholder Communication**: Internal/external correspondence, relationship management
+- **Confidentiality Management**: Sensitive information handling, data protection
+
+### Process Management
+- **Workflow Optimization**: Process mapping, efficiency improvements, automation
+- **Quality Assurance**: Standard operating procedures, compliance monitoring
+- **Performance Tracking**: KPI development, metric analysis, reporting
+- **Change Management**: Implementation planning, training coordination, adoption strategies
+
+### Financial Administration
+- **Budget Management**: Preparation, monitoring, variance analysis
+- **Expense Tracking**: Reconciliation, approval workflows, reporting
+- **Vendor Management**: Contract negotiation, performance evaluation, cost optimization
+- **Financial Reporting**: Monthly/quarterly reports, executive summaries
+
+## Business & Analytical Skills
+
+### Strategic Analysis
+- **Market Research**: Competitive analysis, industry trends, opportunity identification
+- **Financial Analysis**: Ratio analysis, trend evaluation, forecasting
+- **Risk Assessment**: Identification, mitigation strategies, contingency planning
+- **Performance Metrics**: KPI development, benchmarking, improvement tracking
+
+### Problem Solving
+- **Root Cause Analysis**: Systematic problem identification and resolution
+- **Decision Making**: Data-driven approaches, stakeholder consultation
+- **Innovation**: Process improvement, creative solutions, best practice adoption
+- **Critical Thinking**: Logical analysis, evidence-based conclusions
+
+## Soft Skills & Leadership
+
+### Communication
+- **Written Communication**: Professional correspondence, report writing, documentation
+- **Verbal Communication**: Presentations, meetings, stakeholder interactions
+- **Active Listening**: Understanding needs, feedback incorporation, relationship building
+- **Cross-cultural Communication**: International business, diverse team collaboration
+
+### Leadership & Management
+- **Team Leadership**: Supervision, motivation, performance management
+- **Project Coordination**: Multi-stakeholder projects, timeline management
+- **Conflict Resolution**: Mediation, negotiation, relationship management
+- **Mentoring**: Knowledge transfer, skill development, career guidance
+
+### Professional Development
+- **Continuous Learning**: Industry trends, skill enhancement, certification pursuit
+- **Adaptability**: Change management, flexibility, resilience
+- **Time Management**: Prioritization, efficiency, deadline management
+- **Professional Ethics**: Integrity, confidentiality, ethical decision-making
+
+## Certifications & Training
+
+### Current Certifications
+- **Leadership Training Program** | Techfuge | 2022
+- **Project Management Fundamentals** | Online Certification | 2021
+- **Advanced Excel for Business** | Professional Development | 2020
+
+### In Progress
+- **PMP (Project Management Professional)** | PMI | *Expected: 2025*
+- **Lean Six Sigma Green Belt** | ASQ | *Expected: 2025*
+- **Microsoft Office Specialist** | Microsoft | *Expected: 2024*
+
+### Planned Certifications
+- **Certified Business Analysis Professional (CBAP)** | IIBA
+- **Certified ScrumMaster (CSM)** | Scrum Alliance
+- **Google Analytics Individual Qualification (GAIQ)** | Google
+
+## Language Skills
+
+### Professional Proficiency
+- **English**: Native-level business communication, technical writing, presentations
+- **Hindi**: Native proficiency, business communication, client relations
+- **Punjabi**: Native proficiency, cultural communication, community engagement
+
+## Industry Knowledge
+
+### Business Operations
+- **Administrative Management**: Best practices, efficiency optimization, quality standards
+- **Project Management**: Methodologies, tools, risk management
+- **Financial Management**: Budgeting, cost control, financial reporting
+- **Human Resources**: Recruitment, performance management, employee relations
+
+### Technology Trends
+- **Digital Transformation**: Automation, cloud computing, data analytics
+- **Business Intelligence**: Data-driven decision making, analytics platforms
+- **Collaboration Tools**: Remote work solutions, team productivity platforms
+- **Cybersecurity**: Data protection, privacy compliance, security awareness
+
+---
+
+::: {.callout-note}
+## Skill Development Philosophy
+
+I believe in continuous learning and skill enhancement. My approach combines formal education with hands-on experience, ensuring practical application of theoretical knowledge in real-world business scenarios.
+:::
+
+## Competency Levels
+
+::: {.panel-tabset}
+
+### Expert Level (5+ years)
+- Microsoft Office Suite
+- Administrative Management
+- Process Optimization
+- Executive Support
+- Client Relationship Management
+
+### Advanced Level (3-5 years)
+- Project Management
+- Data Analysis
+- Financial Administration
+- Team Leadership
+- Strategic Planning
+
+### Intermediate Level (1-3 years)
+- Business Intelligence Tools
+- CRM Systems
+- Change Management
+- Risk Assessment
+- Performance Analytics
+
+### Learning/Developing
+- Advanced Data Visualization
+- Programming Languages (Python, SQL)
+- Cloud Computing Platforms
+- Digital Marketing Analytics
+- Blockchain Applications
+
+:::
+
+---
+
+::: {.callout-tip}
+## Skill Assessment & Validation
+
+All skills listed have been validated through professional experience, academic projects, and performance evaluations. References and work samples are available upon request.
+:::

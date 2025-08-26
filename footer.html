@@ -1,0 +1,90 @@
+<!-- Footer for MBA Portfolio -->
+<footer class="footer mt-auto py-4 bg-dark text-light">
+  <div class="container">
+    <div class="row">
+      <div class="col-md-6">
+        <h5>Sachin Kumar Pal</h5>
+        <p class="mb-1">MBA Candidate | Executive Administration Professional</p>
+        <p class="mb-1">University Canada West</p>
+        <p class="mb-3">Vancouver, BC, Canada</p>
+      </div>
+      <div class="col-md-6 text-md-end">
+        <h6>Contact</h6>
+        <p class="mb-1">
+          <a href="mailto:thesachinpal039@gmail.com" class="text-light text-decoration-none">
+            <i class="fas fa-envelope me-2"></i>thesachinpal039@gmail.com
+          </a>
+        </p>
+        <p class="mb-1">
+          <a href="https://linkedin.com/in/sachin-kumar-pal" class="text-light text-decoration-none" target="_blank" rel="noopener">
+            <i class="fab fa-linkedin me-2"></i>LinkedIn
+          </a>
+        </p>
+        <p class="mb-3">
+          <a href="contact.html" class="text-light text-decoration-none">
+            <i class="fas fa-address-card me-2"></i>Contact Form
+          </a>
+        </p>
+      </div>
+    </div>
+    <hr class="my-3">
+    <div class="row">
+      <div class="col-md-6">
+        <p class="mb-0">&copy; 2024 Sachin Kumar Pal. All rights reserved.</p>
+      </div>
+      <div class="col-md-6 text-md-end">
+        <p class="mb-0">
+          <small>Built with <a href="https://quarto.org" class="text-light text-decoration-none" target="_blank" rel="noopener">Quarto</a></small>
+        </p>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- Font Awesome for icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+<!-- Contact form validation script -->
+<script>
+// Form validation
+(function() {
+  'use strict';
+  window.addEventListener('load', function() {
+    var forms = document.getElementsByClassName('needs-validation');
+    var validation = Array.prototype.filter.call(forms, function(form) {
+      form.addEventListener('submit', function(event) {
+        if (form.checkValidity() === false) {
+          event.preventDefault();
+          event.stopPropagation();
+        }
+        form.classList.add('was-validated');
+      }, false);
+    });
+  }, false);
+})();
+
+// Smooth scrolling for anchor links
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+  anchor.addEventListener('click', function (e) {
+    e.preventDefault();
+    const target = document.querySelector(this.getAttribute('href'));
+    if (target) {
+      target.scrollIntoView({
+        behavior: 'smooth',
+        block: 'start'
+      });
+    }
+  });
+});
+
+// Add loading animation for form submission
+document.querySelectorAll('form').forEach(form => {
+  form.addEventListener('submit', function() {
+    const submitBtn = this.querySelector('button[type="submit"]');
+    if (submitBtn) {
+      submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin me-2"></i>Sending...';
+      submitBtn.disabled = true;
+    }
+  });
+});
+</script>

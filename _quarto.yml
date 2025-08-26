@@ -1,0 +1,40 @@
+project:
+  type: book
+  output-dir: _site
+
+book:
+  title: "Sachin Kumar Pal - MBA Portfolio"
+  author: "Sachin Kumar Pal"
+  date: today
+  chapters:
+    - index.qmd
+    - resume.qmd
+    - projects.qmd
+    - skills.qmd
+    - contact.qmd
+    - reflection.qmd
+    - appendix.qmd
+
+format:
+  html:
+    theme: cosmo
+    toc: true
+    toc-location: left
+    navigation:
+      style: wide
+    css: styles.css
+    include-in-header: header.html
+    include-after-body: footer.html
+
+execute:
+  echo: true
+  warning: false
+  error: false
+
+# filters:
+#   - include-code-files
+
+# GitHub Pages deployment settings
+github-pages:
+  branch: main
+  path: _site

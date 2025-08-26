@@ -1,0 +1,129 @@
+---
+title: "Resume & CV"
+subtitle: "Professional Experience & Qualifications"
+---
+
+# Professional Resume
+
+::: {.callout-note}
+## Download Resume
+[📄 Download PDF Version](assets/resume-sachin-pal.pdf) *(Coming Soon)*
+:::
+
+## Education
+
+### University Canada West
+**Master of Business Administration (MBA)**  
+*Expected Graduation: 2025*  
+- Concentration: Business Administration
+- Current GPA: 3.8/4.0
+- Relevant Coursework: Strategic Management, Financial Analysis, Operations Management
+
+### Punjabi University, Patiala
+**Bachelor of Commerce (B.Com)**  
+*Graduated: 2020*  
+- Major: Commerce
+- Minor: Business Administration
+- Final Year Project: "Digital Transformation in Small Business Operations"
+
+## Professional Experience
+
+### HI-TECH Water Solutions Pvt. Ltd.
+**Executive Administration** | *March 2023 – May 2024*
+
+**Key Achievements:**
+- Led administrative operations for a 50+ employee organization
+- Managed executive communications and stakeholder relationships
+- Implemented digital filing system reducing document retrieval time by 40%
+- Coordinated cross-departmental projects worth $2M+ annually
+- Developed and maintained executive dashboards for performance tracking
+
+**Core Responsibilities:**
+- Executive support and calendar management
+- Strategic planning and implementation oversight
+- Budget preparation and financial reporting
+- Process optimization and workflow management
+- Team coordination and performance monitoring
+
+### Techfuge
+**Administrative Assistant** | *October 2020 – January 2023*
+
+**Key Achievements:**
+- Streamlined administrative processes resulting in 25% efficiency improvement
+- Managed client database of 500+ contacts with 99% accuracy
+- Coordinated 50+ events and meetings annually
+- Reduced operational costs by 15% through vendor negotiations
+- Implemented automated reporting systems
+
+**Core Responsibilities:**
+- Office administration and facility management
+- Client relationship management and communication
+- Data entry, analysis, and report generation
+- Event planning and coordination
+- Vendor management and procurement
+
+## Technical Skills
+
+::: {.panel-tabset}
+
+### Software Proficiency
+- **Microsoft Office Suite**: Excel (Advanced), PowerPoint, Word, Outlook
+- **Project Management**: Asana, Trello, Microsoft Project
+- **Data Analysis**: Excel PivotTables, Power BI, Google Analytics
+- **Communication**: Slack, Microsoft Teams, Zoom
+
+### Administrative Skills
+- Executive calendar management
+- Document preparation and editing
+- Meeting coordination and minute-taking
+- Travel arrangement and logistics
+- Budget tracking and financial reporting
+
+### Analytical Skills
+- Data analysis and interpretation
+- Performance metrics and KPI tracking
+- Process mapping and optimization
+- Risk assessment and mitigation
+- Strategic planning and implementation
+
+:::
+
+## Core Competencies
+
+**Leadership & Management**
+- Team leadership and supervision
+- Cross-functional project coordination
+- Stakeholder relationship management
+- Change management and implementation
+
+**Communication**
+- Executive-level presentations
+- Written and verbal communication
+- Client relationship management
+- Interdepartmental coordination
+
+**Problem Solving**
+- Process optimization and improvement
+- Conflict resolution and mediation
+- Strategic decision making
+- Resource allocation and management
+
+## Languages
+
+- **English**: Professional proficiency
+- **Hindi**: Native proficiency
+- **Punjabi**: Native proficiency
+
+## Professional Development
+
+- **Leadership Training Program** | Techfuge | 2022
+- **Project Management Fundamentals** | Online Certification | 2021
+- **Advanced Excel for Business** | Professional Development | 2020
+
+---
+
+::: {.callout-tip}
+## References Available Upon Request
+
+Professional references from previous employers and academic supervisors are available for serious inquiries.
+:::

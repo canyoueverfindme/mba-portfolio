@@ -1,0 +1,166 @@
+---
+title: "Contact"
+subtitle: "Get in Touch"
+---
+
+# Contact Information
+
+I'm always interested in discussing new opportunities, collaborations, or professional connections. Feel free to reach out through any of the channels below.
+
+## Professional Contact
+
+::: {.callout-note}
+### Primary Contact
+**Email**: [thesachinpal039@gmail.com](mailto:thesachinpal039@gmail.com)  
+**LinkedIn**: [linkedin.com/in/sachin-kumar-pal](https://linkedin.com/in/sachin-kumar-pal) *(Coming Soon)*  
+**Location**: Vancouver, BC, Canada
+:::
+
+## Contact Form
+
+::: {.callout-tip}
+### Send a Message
+Use the form below to send me a direct message. I typically respond within 24-48 hours.
+:::
+
+<div class="contact-form">
+<form action="https://formspree.io/f/your-form-id" method="POST" class="needs-validation" novalidate>
+  <div class="row">
+    <div class="col-md-6 mb-3">
+      <label for="firstName" class="form-label">First Name *</label>
+      <input type="text" class="form-control" id="firstName" name="firstName" required>
+      <div class="invalid-feedback">
+        Please provide your first name.
+      </div>
+    </div>
+    <div class="col-md-6 mb-3">
+      <label for="lastName" class="form-label">Last Name *</label>
+      <input type="text" class="form-control" id="lastName" name="lastName" required>
+      <div class="invalid-feedback">
+        Please provide your last name.
+      </div>
+    </div>
+  </div>
+  
+  <div class="mb-3">
+    <label for="email" class="form-label">Email Address *</label>
+    <input type="email" class="form-control" id="email" name="email" required>
+    <div class="invalid-feedback">
+      Please provide a valid email address.
+    </div>
+  </div>
+  
+  <div class="mb-3">
+    <label for="subject" class="form-label">Subject *</label>
+    <select class="form-select" id="subject" name="subject" required>
+      <option value="">Choose a subject...</option>
+      <option value="job-opportunity">Job Opportunity</option>
+      <option value="consulting-project">Consulting Project</option>
+      <option value="collaboration">Research Collaboration</option>
+      <option value="networking">Professional Networking</option>
+      <option value="other">Other</option>
+    </select>
+    <div class="invalid-feedback">
+      Please select a subject.
+    </div>
+  </div>
+  
+  <div class="mb-3">
+    <label for="message" class="form-label">Message *</label>
+    <textarea class="form-control" id="message" name="message" rows="5" required placeholder="Please provide details about your inquiry..."></textarea>
+    <div class="invalid-feedback">
+      Please provide a message.
+    </div>
+  </div>
+  
+  <div class="mb-3 form-check">
+    <input type="checkbox" class="form-check-input" id="privacy" name="privacy" required>
+    <label class="form-check-label" for="privacy">
+      I agree to the privacy policy and consent to being contacted regarding my inquiry.
+    </label>
+    <div class="invalid-feedback">
+      You must agree before submitting.
+    </div>
+  </div>
+  
+  <button type="submit" class="btn btn-primary">Send Message</button>
+</form>
+</div>
+
+## Professional Availability
+
+### Response Times
+- **Email**: Within 24-48 hours
+- **LinkedIn**: Within 48-72 hours
+- **Urgent Inquiries**: Please indicate in subject line
+
+### Preferred Contact Methods
+1. **Email** - Best for detailed inquiries and attachments
+2. **LinkedIn** - Professional networking and brief messages
+3. **Contact Form** - General inquiries and initial contact
+
+## Areas of Interest
+
+### Professional Opportunities
+- Executive Administration roles
+- Project Management positions
+- Business Analysis opportunities
+- Strategic planning and consulting
+- Process optimization projects
+
+### Collaboration Topics
+- MBA research projects
+- Case study development
+- Business process improvement
+- Digital transformation initiatives
+- Cross-cultural business strategies
+
+### Networking Interests
+- Professional development groups
+- Industry associations
+- Alumni networks
+- Mentorship opportunities
+- Knowledge sharing forums
+
+## Location & Availability
+
+### Current Location
+**Vancouver, British Columbia, Canada**
+
+### Availability
+- **Full-time opportunities**: Available for immediate start
+- **Part-time consulting**: Flexible scheduling
+- **Remote work**: Fully equipped for virtual collaboration
+- **Travel**: Willing to travel for important meetings or projects
+
+### Time Zone
+**Pacific Standard Time (PST)** / **Pacific Daylight Time (PDT)**
+
+---
+
+::: {.callout-warning}
+## Privacy & Professionalism
+
+- All communications are treated with strict confidentiality
+- Professional inquiries only, please
+- I do not respond to unsolicited sales or marketing messages
+- Personal information will not be shared without explicit consent
+:::
+
+## Alternative Contact Methods
+
+### Professional Networks
+- **LinkedIn**: [linkedin.com/in/sachin-kumar-pal](https://linkedin.com/in/sachin-kumar-pal)
+- **University Canada West Alumni Network**: Available through university portal
+- **Professional Associations**: Member of relevant industry groups
+
+### Emergency Contact
+For urgent professional matters only, please include "URGENT" in the subject line of your email.
+
+---
+
+::: {.callout-tip}
+## Let's Connect
+
+I'm always excited to meet new professionals and explore potential collaborations. Whether you have a specific opportunity in mind or just want to connect, I'd love to hear from you!
+:::

@@ -1,0 +1,154 @@
+---
+title: "Projects & Case Studies"
+subtitle: "MBA-Level Research & Business Analysis"
+---
+
+# Academic & Professional Projects
+
+This section showcases my MBA coursework, case studies, and professional projects that demonstrate analytical thinking, strategic planning, and business acumen.
+
+## MBA Course Projects
+
+### Strategic Management Analysis
+**Course**: Strategic Management | **Grade**: A+ | **Fall 2024**
+
+**Project Overview**: Comprehensive analysis of Tesla's competitive positioning in the electric vehicle market.
+
+**Key Deliverables**:
+- Porter's Five Forces analysis
+- SWOT analysis and strategic recommendations
+- Financial performance evaluation
+- Market entry strategy for emerging markets
+
+**Skills Demonstrated**:
+- Strategic analysis and planning
+- Financial modeling and forecasting
+- Market research and competitive intelligence
+- Executive presentation skills
+
+### Operations Management Case Study
+**Course**: Operations Management | **Grade**: A | **Fall 2024**
+
+**Project**: Process Optimization at Hi-Tech Water Solutions
+
+**Problem Statement**: Inefficient inventory management leading to 30% stockouts and 25% excess inventory costs.
+
+**Solution Implemented**:
+- Implemented Just-In-Time (JIT) inventory system
+- Developed automated reorder point calculations
+- Established vendor performance metrics
+- Created real-time inventory dashboards
+
+**Results Achieved**:
+- 40% reduction in stockout incidents
+- 35% decrease in excess inventory costs
+- 50% improvement in order fulfillment time
+- $150K annual cost savings
+
+## Professional Case Studies
+
+### Business Administration Efficiency at Techfuge
+**Duration**: 6 months | **Role**: Project Lead
+
+**Challenge**: Manual administrative processes causing delays and errors in client service delivery.
+
+**Analysis & Implementation**:
+1. **Process Mapping**: Documented current workflows and identified bottlenecks
+2. **Technology Integration**: Implemented CRM system and automated reporting
+3. **Training Program**: Developed comprehensive staff training on new systems
+4. **Performance Monitoring**: Established KPIs and regular review cycles
+
+**Outcomes**:
+- 25% improvement in client response time
+- 99% accuracy in client database management
+- 30% reduction in administrative overhead
+- Enhanced client satisfaction scores
+
+### Digital Transformation Initiative
+**Organization**: HI-TECH Water Solutions | **Duration**: 8 months
+
+**Objective**: Modernize administrative operations through digital transformation.
+
+**Key Initiatives**:
+- **Cloud Migration**: Moved from paper-based to cloud document management
+- **Automation**: Implemented automated invoice processing and approval workflows
+- **Analytics**: Developed executive dashboards for real-time performance tracking
+- **Integration**: Connected disparate systems for seamless data flow
+
+**Business Impact**:
+- 60% reduction in document processing time
+- 45% improvement in data accuracy
+- Enhanced compliance and audit trail
+- Improved decision-making through real-time insights
+
+## Research & Analysis
+
+### Market Entry Strategy for Canadian Market
+**Research Project** | **Spring 2025** *(In Progress)*
+
+**Focus Area**: Strategic analysis for Indian companies entering the Canadian market.
+
+**Research Components**:
+- Market size and growth potential analysis
+- Regulatory environment assessment
+- Competitive landscape evaluation
+- Entry mode recommendations
+- Risk assessment and mitigation strategies
+
+### Financial Performance Analysis
+**Course**: Financial Analysis | **Grade**: A | **Fall 2024**
+
+**Project**: Comparative analysis of Fortune 500 companies' financial performance during economic uncertainty.
+
+**Methodology**:
+- Financial ratio analysis
+- Trend analysis and forecasting
+- Risk assessment models
+- Industry benchmarking
+
+## Technical Projects
+
+### Data Analytics Dashboard
+**Tools**: Excel, Power BI, Python | **Duration**: 3 months
+
+**Objective**: Create comprehensive business intelligence dashboard for executive decision-making.
+
+**Features**:
+- Real-time KPI tracking
+- Interactive data visualization
+- Automated reporting capabilities
+- Mobile-responsive design
+
+### Process Automation Solutions
+**Technology**: Microsoft Power Automate, Excel VBA | **Duration**: 4 months
+
+**Projects**:
+- Automated expense report processing
+- Email campaign management system
+- Customer feedback analysis automation
+- Inventory tracking and alert system
+
+---
+
+::: {.callout-note}
+## Project Portfolio
+
+Detailed project reports, presentations, and supporting documentation are available upon request. Each project demonstrates practical application of MBA concepts in real-world business scenarios.
+:::
+
+## Future Projects
+
+### Planned Research Areas
+- **Sustainability in Business Operations**: Environmental impact assessment and green business practices
+- **Global Supply Chain Optimization**: Post-pandemic supply chain resilience strategies
+- **Digital Marketing ROI Analysis**: Performance measurement and optimization strategies
+- **Leadership Development Programs**: Effectiveness evaluation and improvement recommendations
+
+---
+
+::: {.callout-tip}
+## Collaboration Opportunities
+
+Interested in discussing potential research collaborations or consulting projects?  
+[Contact me](contact.html) to explore partnership opportunities.
+:::
