@@ -1,0 +1,301 @@
+/* Custom Styles for MBA Portfolio */
+
+/* Professional color scheme */
+:root {
+  --primary-color: #2c3e50;
+  --secondary-color: #3498db;
+  --accent-color: #e74c3c;
+  --text-color: #2c3e50;
+  --light-gray: #ecf0f1;
+  --dark-gray: #7f8c8d;
+  --success-color: #27ae60;
+  --warning-color: #f39c12;
+}
+
+/* Typography enhancements */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  color: var(--text-color);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 600;
+  color: var(--primary-color);
+  margin-top: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+h1 {
+  font-size: 2.5rem;
+  border-bottom: 3px solid var(--secondary-color);
+  padding-bottom: 0.5rem;
+}
+
+h2 {
+  font-size: 2rem;
+  color: var(--secondary-color);
+}
+
+/* Callout styling */
+.callout-note {
+  background-color: #f8f9fa;
+  border-left: 4px solid var(--secondary-color);
+  padding: 1rem;
+  margin: 1.5rem 0;
+  border-radius: 0 4px 4px 0;
+}
+
+.callout-tip {
+  background-color: #d1ecf1;
+  border-left: 4px solid var(--success-color);
+  padding: 1rem;
+  margin: 1.5rem 0;
+  border-radius: 0 4px 4px 0;
+}
+
+.callout-warning {
+  background-color: #fff3cd;
+  border-left: 4px solid var(--warning-color);
+  padding: 1rem;
+  margin: 1.5rem 0;
+  border-radius: 0 4px 4px 0;
+}
+
+/* Contact form styling */
+.contact-form {
+  background-color: var(--light-gray);
+  padding: 2rem;
+  border-radius: 8px;
+  margin: 2rem 0;
+}
+
+.contact-form .form-control,
+.contact-form .form-select {
+  border: 2px solid #ddd;
+  border-radius: 4px;
+  padding: 0.75rem;
+  transition: border-color 0.3s ease;
+}
+
+.contact-form .form-control:focus,
+.contact-form .form-select:focus {
+  border-color: var(--secondary-color);
+  box-shadow: 0 0 0 0.2rem rgba(52, 152, 219, 0.25);
+}
+
+.contact-form .btn-primary {
+  background-color: var(--secondary-color);
+  border-color: var(--secondary-color);
+  padding: 0.75rem 2rem;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.contact-form .btn-primary:hover {
+  background-color: #2980b9;
+  border-color: #2980b9;
+  transform: translateY(-2px);
+}
+
+/* Panel tabsets styling */
+.panel-tabset {
+  margin: 2rem 0;
+}
+
+.panel-tabset .tab-content {
+  border: 1px solid #ddd;
+  border-top: none;
+  padding: 1.5rem;
+  background-color: white;
+  border-radius: 0 0 4px 4px;
+}
+
+.panel-tabset .nav-tabs {
+  border-bottom: 1px solid #ddd;
+}
+
+.panel-tabset .nav-tabs .nav-link {
+  border: 1px solid transparent;
+  border-radius: 4px 4px 0 0;
+  color: var(--dark-gray);
+  font-weight: 500;
+  padding: 0.75rem 1.5rem;
+  transition: all 0.3s ease;
+}
+
+.panel-tabset .nav-tabs .nav-link:hover {
+  border-color: #e9ecef #e9ecef #dee2e6;
+  color: var(--primary-color);
+}
+
+.panel-tabset .nav-tabs .nav-link.active {
+  color: var(--secondary-color);
+  background-color: white;
+  border-color: #ddd #ddd white;
+}
+
+/* Skills and competencies styling */
+.skill-category {
+  background-color: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 1.5rem;
+  margin: 1rem 0;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.skill-level {
+  display: inline-block;
+  padding: 0.25rem 0.75rem;
+  border-radius: 20px;
+  font-size: 0.875rem;
+  font-weight: 500;
+  margin: 0.25rem;
+}
+
+.skill-level.expert {
+  background-color: var(--success-color);
+  color: white;
+}
+
+.skill-level.advanced {
+  background-color: var(--secondary-color);
+  color: white;
+}
+
+.skill-level.intermediate {
+  background-color: var(--warning-color);
+  color: white;
+}
+
+.skill-level.learning {
+  background-color: var(--dark-gray);
+  color: white;
+}
+
+/* Project cards styling */
+.project-card {
+  background-color: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 1.5rem;
+  margin: 1.5rem 0;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 4px 16px rgba(0,0,0,0.15);
+}
+
+.project-card h3 {
+  color: var(--secondary-color);
+  margin-bottom: 1rem;
+}
+
+.project-card .project-meta {
+  color: var(--dark-gray);
+  font-size: 0.9rem;
+  margin-bottom: 1rem;
+}
+
+/* Navigation enhancements */
+.navbar {
+  background-color: var(--primary-color) !important;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.navbar-brand {
+  font-weight: 700;
+  color: white !important;
+}
+
+.navbar-nav .nav-link {
+  color: rgba(255,255,255,0.8) !important;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover {
+  color: white !important;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  h1 {
+    font-size: 2rem;
+  }
+  
+  h2 {
+    font-size: 1.75rem;
+  }
+  
+  .contact-form {
+    padding: 1rem;
+  }
+  
+  .project-card {
+    margin: 1rem 0;
+  }
+}
+
+/* Print styles */
+@media print {
+  .navbar,
+  .contact-form,
+  .btn {
+    display: none !important;
+  }
+  
+  body {
+    font-size: 12pt;
+    line-height: 1.4;
+  }
+  
+  h1, h2, h3 {
+    page-break-after: avoid;
+  }
+  
+  .callout-note,
+  .callout-tip,
+  .callout-warning {
+    border: 1px solid #ccc;
+    background-color: #f9f9f9;
+  }
+}
+
+/* Accessibility improvements */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Focus indicators for accessibility */
+.btn:focus,
+.form-control:focus,
+.form-select:focus,
+.nav-link:focus {
+  outline: 2px solid var(--secondary-color);
+  outline-offset: 2px;
+}
+
+/* High contrast mode support */
+@media (prefers-contrast: high) {
+  :root {
+    --primary-color: #000000;
+    --secondary-color: #0066cc;
+    --text-color: #000000;
+    --light-gray: #ffffff;
+  }
+  
+  .callout-note,
+  .callout-tip,
+  .callout-warning {
+    border-width: 2px;
+  }
+}
